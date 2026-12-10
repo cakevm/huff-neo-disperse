@@ -65,12 +65,13 @@ forge script script/DeployForwarder.s.sol --rpc-url <RPC_URL> --private-key <KEY
 forge script script/DeployDisperse.s.sol --rpc-url <RPC_URL> --private-key <KEY> --broadcast
 ```
 
-Both are deployed to Ethereum mainnet:
+Both are deployed to these chains, at the same addresses:
 
-| Contract | Address |
-|---|---|
-| Forwarder | [`0xF000000000Ae9a463979125d6C3df571d9853200`](https://etherscan.io/address/0xF000000000Ae9a463979125d6C3df571d9853200) |
-| Disperse | [`0xD000000000D826d1525e0D209D7ac8C3b15D2C47`](https://etherscan.io/address/0xD000000000D826d1525e0D209D7ac8C3b15D2C47) |
+| Chain | Forwarder `0xF000000000Ae9a463979125d6C3df571d9853200` | Disperse `0xD000000000D826d1525e0D209D7ac8C3b15D2C47` |
+|---|---|---|
+| Ethereum mainnet | [Etherscan](https://etherscan.io/address/0xF000000000Ae9a463979125d6C3df571d9853200) | [Etherscan](https://etherscan.io/address/0xD000000000D826d1525e0D209D7ac8C3b15D2C47) |
+| Sepolia | [Etherscan](https://sepolia.etherscan.io/address/0xF000000000Ae9a463979125d6C3df571d9853200) | [Etherscan](https://sepolia.etherscan.io/address/0xD000000000D826d1525e0D209D7ac8C3b15D2C47) |
+| Hoodi | [Etherscan](https://hoodi.etherscan.io/address/0xF000000000Ae9a463979125d6C3df571d9853200) | [Etherscan](https://hoodi.etherscan.io/address/0xD000000000D826d1525e0D209D7ac8C3b15D2C47) |
 
 Disperse pays contracts through the forwarder at its built-in address, so only use it on a chain where the forwarder is deployed. `DeployDisperse.s.sol` refuses to run without it.
 

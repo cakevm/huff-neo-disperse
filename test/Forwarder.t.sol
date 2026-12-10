@@ -73,6 +73,8 @@ contract ForwarderTest is Test {
 
     function testFuzz_sendsTheValueToAnyAddress(address recipient, uint96 value) public {
         vm.assume(recipient != FORWARDER);
+        // The test contract pays the value itself, so as the recipient its balance would not change
+        vm.assume(recipient != address(this));
         uint256 before = recipient.balance;
         assertTrue(forward(value, abi.encode(recipient)));
         assertEq(recipient.balance, before + value);
